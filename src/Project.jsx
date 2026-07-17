@@ -74,16 +74,10 @@ features: [
   "Fast-loading, SEO-friendly architecture for better performance.",
   "Professional contact and lead generation system."
 ],
-technologies: [
-  "React",
-  "TypeScript",
-  "Tailwind CSS",
-  "Vite",
-  "JavaScript"
-],
+technologies: [ "React", "TypeScript","Tailwind CSS","Vite", "JavaScript" ],
 liveLink: "https://aisamuraiai.in/",
 sourceLink: "https://github.com/Prakharbansall/Samurai-AI" 
-   
+    },
     {
       title: "Tic-Tac-Toe Master",
       subtitle: "Interactive Web-Based Game",
