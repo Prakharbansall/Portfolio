@@ -64,20 +64,25 @@ export default function ProjectCard() {
       sourceLink: "https://github.com/Prakharbansall/Aali-Const",
     },
     {
-      title: "E-Commerce Platform",
-      subtitle: "Full-Stack Retail Application",
-      overview: `A dynamic, full-stack e-commerce platform built with Express.js and a classic frontend stack. This project showcases the ability to build scalable and user-friendly web applications, encompassing both frontend and backend components.`,
-      features: [
-        "Dynamic product display with detailed information.",
-        "Fully functional shopping cart: add, remove, and adjust item quantities.",
-        "Secure user authentication and registration system.",
-        "Efficient order management for users to track their purchases.",
-        "Responsive design ensuring a seamless experience on all devices."
-      ],
-      technologies: ["HTML", "CSS", "JavaScript", "Express.js", "Git"],
-      liveLink: "https://e-commerce-zeta-orcin.vercel.app/",
-      sourceLink: "https://github.com/Prakharbansall/E-commerce-",
-    },
+title: "AISamurai AI",
+subtitle: "AI Automation & Business Solutions Platform",
+overview: `A modern AI-powered business automation platform designed to help organizations streamline operations through intelligent automation, AI chatbots, workflow optimization, and scalable digital solutions. The project demonstrates expertise in building responsive, high-performance web applications with a strong focus on user experience and business growth.`,
+features: [
+  "Modern and responsive UI optimized for all devices.",
+  "AI-powered business automation and workflow solutions.",
+  "Interactive service showcase with intuitive navigation.",
+  "Fast-loading, SEO-friendly architecture for better performance.",
+  "Professional contact and lead generation system."
+],
+technologies: [
+  "React",
+  "TypeScript",
+  "Tailwind CSS",
+  "Vite",
+  "JavaScript"
+],
+liveLink: "https://aisamuraiai.in/",
+sourceLink: "https://github.com/Prakharbansall/Samurai-AI" 
    
     {
       title: "Tic-Tac-Toe Master",
