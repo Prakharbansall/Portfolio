@@ -17,7 +17,6 @@ export default function JsonLd() {
         "@id": `${SITE_URL}/#person`,
         name: profile.name,
         url: SITE_URL,
-        image: `${SITE_URL}/tech-hero.jpg`,
         email: profile.email,
         jobTitle: "Software Developer",
         sameAs: [socials.github, socials.linkedin, socials.twitter, socials.instagram],

@@ -1,6 +1,6 @@
 # TODO
 
-- The hero uses an abstract technology image from Unsplash at `public/tech-hero.jpg`.
+- The hero uses a CSS/SVG-style PB code card, with no personal or external hero image.
 - AISamurai AI preview is a clean branded preview graphic because the live site could not be reached during screenshot capture.
 - Confirm the unverified SEO claim of "400+ keywords ranking": reporting period and whether it is verified in a rank tracker or Search Console.
 - Confirm the unverified Search Console growth "~3K to 103K": metric (clicks or impressions), exact values, and start/end date range.
