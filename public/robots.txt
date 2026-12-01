@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-xi-gules-z35l4vhvla.vercel.app/sitemap.xml
