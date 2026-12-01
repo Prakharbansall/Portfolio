@@ -21,7 +21,7 @@ export default function Hero() {
         </div>
         <div className="hero-visual">
           <div className="profile-frame">
-            <img src={profile.image} alt={profile.imageAlt} width="1200" height="800" fetchPriority="high" />
+            <img src={profile.image} alt={profile.imageAlt} width="1200" height="1800" fetchPriority="high" />
           </div>
           <ul className="hero-specialties" aria-label="Areas of focus">
             <li>Frontend</li>

@@ -8,6 +8,7 @@ export default function JsonLd() {
         "@type": "WebSite",
         "@id": `${SITE_URL}/#website`,
         url: SITE_URL,
+        image: `${SITE_URL}${profile.image}`,
         name: profile.name,
         description: seoMeta.description,
         inLanguage: "en",

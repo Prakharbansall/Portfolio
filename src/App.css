@@ -84,7 +84,7 @@ section { scroll-margin-top: var(--nav-height); }
 .hero-visual { position: relative; display: grid; justify-items: center; align-content: center; min-height: 520px; }
 .profile-frame {
   width: min(430px, 100%);
-  aspect-ratio: 4 / 4.5;
+  aspect-ratio: 4 / 5;
   padding: 8px;
   overflow: hidden;
   border: 1px solid rgba(148,163,184,.24);
@@ -96,7 +96,7 @@ section { scroll-margin-top: var(--nav-height); }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 62%;
   border-radius: 21px;
 }
 .hero-specialties { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; padding: 0; margin: 20px 0 0; }

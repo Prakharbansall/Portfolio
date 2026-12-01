@@ -15,8 +15,8 @@ export const profile = {
   headline:
     "Software Developer | Frontend & MERN Stack Developer | SEO Specialist",
   email: "prakharbansal977@gmail.com",
-  image: "/hero-developer.jpg",
-  imageAlt: "A team collaborating around laptops in a workspace",
+  image: "/profile.jpg",
+  imageAlt: "Prakhar Bansal smiling",
   resumeUrl:
     "https://drive.google.com/file/d/1g0Ebo_iv-yDZJH3EF7W4sb8Mo3dxEzr9/view?usp=sharing",
   location: "India",
