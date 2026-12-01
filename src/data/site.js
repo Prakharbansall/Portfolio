@@ -13,10 +13,10 @@ export const profile = {
   name: "Prakhar Bansal",
   firstName: "Prakhar",
   headline:
-    "Software Developer | WordPress & MERN Stack Developer | SEO Specialist",
+    "Software Developer | Frontend & MERN Stack Developer | SEO Specialist",
   email: "prakharbansal977@gmail.com",
-  image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=88",
-  imageAlt: "Developer working on code at a desk",
+  image: "/developer-workspace.jpg",
+  imageAlt: "Modern laptop and code workspace",
   resumeUrl:
     "https://drive.google.com/file/d/1g0Ebo_iv-yDZJH3EF7W4sb8Mo3dxEzr9/view?usp=sharing",
   location: "India",
@@ -24,9 +24,9 @@ export const profile = {
 
 /**
  * WhatsApp: digits only, country code first, no +, spaces, or dashes.
- * 91 + 9772246521 from the project brief.
+ * 91 + 9772264521 from the project brief.
  */
-export const WHATSAPP_NUMBER = "919772246521";
+export const WHATSAPP_NUMBER = "919772264521";
 
 export const WHATSAPP_MESSAGE =
   "Hi Prakhar, I visited your portfolio and would like to discuss a job opportunity, website development project, or SEO services.";
@@ -53,14 +53,14 @@ export const socials = {
 
 export const hero = {
   intro:
-    "I design and build web products that are easy to use, fast to ship, and built to be found. WordPress and MERN are where I spend most of my time; SEO helps every project get discovered.",
+    "I build responsive web experiences with the MERN stack and improve their organic visibility through practical SEO. I care about clean interfaces, dependable functionality, and making products easier to find.",
 };
 
 export const about = {
   paragraphs: [
-    "I'm Prakhar - a WordPress and MERN stack developer who likes turning a messy brief into a clean, responsive app people can actually use.",
-    "I work across the UI, the API, and the bits in between: React on the front, Node and Express when a backend is needed, MongoDB or SQL when data has to stick. I care about layouts that hold up on a phone, pages that load without drama, and interfaces that don't need a tutorial.",
-    "Alongside product work, I build WordPress websites and handle SEO so sites don't just look finished - they are easy to manage and can rank. Technical SEO, on-page work, and Search Console are part of how I ship.",
+    "I'm Prakhar, a software developer focused on frontend and MERN stack work. I enjoy turning ideas into responsive, user-friendly applications that feel clear and work reliably across devices.",
+    "I build interfaces with React and JavaScript, work across Node.js and Express APIs, and use MongoDB or SQL for data. I pay attention to the details that make an app comfortable to use: visual hierarchy, responsive layouts, and straightforward interactions.",
+    "Alongside development, I work in SEO and digital marketing to improve organic visibility. This includes technical SEO, on-page and off-page work, local SEO, keyword research, audits, and internal linking.",
   ],
 };
 
@@ -72,17 +72,16 @@ export const skillGroups = [
       { name: "CSS3", icon: "css" },
       { name: "JavaScript", icon: "js" },
       { name: "React.js", icon: "react" },
-      { name: "Tailwind CSS", icon: "tailwind" },
+      { name: "TypeScript", icon: "ts" },
     ],
   },
   {
-    title: "WordPress",
+    title: "Styling & UI",
     items: [
-      { name: "WordPress", icon: "wordpress" },
-      { name: "Elementor", icon: "elementor" },
-      { name: "WooCommerce", icon: "woocommerce" },
-      { name: "Theme Customization", icon: "theme" },
-      { name: "Website Management", icon: "cms" },
+      { name: "Tailwind CSS", icon: "tailwind" },
+      { name: "Sass", icon: "sass" },
+      { name: "Bootstrap", icon: "bootstrap" },
+      { name: "Responsive Web Design", icon: "responsive" },
     ],
   },
   {
@@ -113,7 +112,7 @@ export const skillGroups = [
 
 export const seo = {
   intro:
-    "I work on organic visibility: making pages crawlable, matching search intent, and fixing the technical issues that quietly hold a site back.",
+    "I help websites grow organic visibility through a practical mix of technical SEO, search intent, content optimization, and data-led improvements. My focus is to make every page easier for search engines to understand and more valuable for users.",
   skills: [
     "Technical SEO",
     "On-Page",
@@ -138,44 +137,38 @@ export const seo = {
   stats: [
     {
       id: "keywords-ranking",
-      value: "TODO",
+      value: null,
       label: "Keywords ranking",
       claimed: "400+ keywords ranking",
-      verified: true,
+      verified: false,
       todo: "Confirm keyword count and reporting period (Search Console / rank tracker).",
     },
     {
       id: "gsc-growth",
-      value: "TODO",
+      value: null,
       label: "Search Console growth",
       claimed: "~3K to 103K",
-      verified: true,
+      verified: false,
       todo: "Confirm metric (clicks vs impressions), start/end values, and date range.",
     },
   ],
   projects: [
     {
-      title: "Vefogix",
-      subtitle: "SEO & Digital Marketing Project",
-      description:
-        "A live website where I apply organic search strategy, on-page optimization, and SEO improvements to strengthen visibility and search performance.",
-      link: "https://www.vefogix.com/",
+      title: "Blueberry Travel",
+      description: "A corporate travel services platform. Worked on search-focused on-page optimization, structured content, and improving technical discoverability for an easier-to-understand website experience.",
+      link: "https://blueberrytravel.com/",
+      image: "https://blueberrytravel.com/static/media/NEWBBTWHITEHORIZONTAL.e872265cdd5ac6d3a75fa106b9cf79d1.svg",
+      work: ["On-page SEO", "Technical SEO", "Content optimization"],
     },
     {
-      title: "Blueberry Travel",
-      subtitle: "Professional Travel Services",
-      description:
-        "A professional travel services website improved through SEO-focused content, search visibility, and digital marketing strategies.",
-      link: "https://blueberrytravel.com/",
+      title: "Vefogix",
+      description: "A marketplace for buying and selling guest posts. SEO work included organic visibility improvements, search-focused page optimization, and strengthening internal discoverability across the platform.",
+      link: "https://www.vefogix.com/",
+      image: "/vefogix.png",
+      work: ["On-page SEO", "Organic visibility", "Internal linking"],
     },
   ],
 };
-
-/**
- * TODO: Add verified roles only - company, title, dates, responsibilities, achievements.
- * No experience records exist in the original project data.
- */
-export const experience = [];
 
 export const projects = [
   {
@@ -192,7 +185,7 @@ export const projects = [
     technologies: ["React", "Tailwind CSS", "JavaScript", "Vite"],
     liveLink: "https://www.aagajtech.in/",
     sourceLink: "https://github.com/Prakharbansall/AAGAJ",
-    image: null, // TODO: add project screenshot
+    image: "/aagaj-preview.png",
   },
   {
     title: "Protico Technology",
@@ -208,7 +201,7 @@ export const projects = [
     technologies: ["React", "Tailwind CSS", "JavaScript", "Vite"],
     liveLink: "https://protico.vercel.app/",
     sourceLink: "https://github.com/Prakharbansall/PROTICO",
-    image: null, // TODO: add project screenshot
+    image: "/protico-preview.jpg",
   },
   {
     title: "RESONERAAI",
@@ -224,7 +217,7 @@ export const projects = [
     technologies: ["React", "Tailwind CSS", "JavaScript", "Vite"],
     liveLink: "https://resoneraa.vercel.app/",
     sourceLink: "https://github.com/Prakharbansall/RESONERAA",
-    image: null, // TODO: add project screenshot
+    image: "/resonerai-preview.jpg",
   },
   {
     title: "Aali Construction",
@@ -240,7 +233,7 @@ export const projects = [
     technologies: ["React", "Tailwind CSS", "JavaScript", "Vite"],
     liveLink: "https://aali-const.vercel.app/",
     sourceLink: "https://github.com/Prakharbansall/Aali-Const",
-    image: null, // TODO: add project screenshot
+    image: "/aali-preview.jpg",
   },
   {
     title: "AISamurai AI",
@@ -257,7 +250,7 @@ export const projects = [
     technologies: ["React", "TypeScript", "Tailwind CSS", "Vite", "JavaScript"],
     liveLink: "https://aisamuraiai.in/",
     sourceLink: "https://github.com/Prakharbansall/Samurai-AI",
-    image: null, // TODO: add project screenshot
+    image: "/aisamurai-preview.svg",
   },
   {
     title: "Tic-Tac-Toe Master",
@@ -273,7 +266,7 @@ export const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "Git"],
     liveLink: "https://prakharbansall.github.io/tictactoe/",
     sourceLink: "https://github.com/Prakharbansall/tictactoe",
-    image: null, // TODO: add project screenshot
+    image: "/tictactoe-preview.jpg",
   },
   {
     title: "Weather Wizard",
@@ -289,7 +282,7 @@ export const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "REST API", "Git"],
     liveLink: "https://weather-app-sooty-one-52.vercel.app/",
     sourceLink: "https://github.com/Prakharbansall/Weather-App",
-    image: null, // TODO: add project screenshot
+    image: "/weather-preview.jpg",
   },
 ];
 
@@ -311,7 +304,7 @@ export const emailjsConfig = {
 };
 
 export const seoMeta = {
-  title: "Prakhar Bansal | WordPress, MERN & SEO",
+  title: "Prakhar Bansal | Frontend & MERN Developer | SEO Specialist",
   description:
-    "Portfolio of Prakhar Bansal - software developer focused on WordPress and MERN stack projects, with practical SEO work. View projects and get in touch.",
+    "Portfolio of Prakhar Bansal, a frontend and MERN stack developer specializing in responsive web applications and SEO. View projects and get in touch.",
 };

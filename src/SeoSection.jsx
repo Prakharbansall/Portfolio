@@ -43,36 +43,35 @@ export default function SeoSection() {
         {seo.projects?.length ? (
           <div className="grid md:grid-cols-2 gap-6 mb-6">
             {seo.projects.map((project) => (
-              <article key={project.title} className="card p-6 sm:p-8 border-cyan-400/20">
-                <p className="text-xs uppercase tracking-widest text-cyan-300 mb-2">SEO Project</p>
-                <h3 className="text-2xl font-semibold text-white">{project.title}</h3>
-                <p className="text-cyan-200/80 mt-1">{project.subtitle}</p>
-                <p className="text-slate-400 mt-3 leading-relaxed">{project.description}</p>
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex justify-center mt-5 px-5 py-3 rounded-full bg-cyan-400 text-slate-950 font-semibold hover:bg-cyan-300 transition-colors"
-                >
-                  Visit Website
-                </a>
+              <article key={project.title} className="project-card overflow-hidden border-cyan-400/20">
+                <div className="seo-project-preview">
+                  <img src={project.image} alt={`${project.title} website preview`} width="1200" height="630" loading="lazy" />
+                </div>
+                <div className="project-body">
+                  <p className="project-subtitle">SEO Project</p>
+                  <h3>{project.title}</h3>
+                  <p className="project-overview">{project.description}</p>
+                  {project.work?.length ? (
+                    <ul className="tech-tags" aria-label="SEO work completed">
+                      {project.work.map((item) => <li key={item}>{item}</li>)}
+                    </ul>
+                  ) : null}
+                  <div className="project-links">
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Visit ${project.title} website`}
+                    >
+                      Visit Website
+                    </a>
+                  </div>
+                </div>
               </article>
             ))}
           </div>
         ) : null}
 
-        <div className="grid sm:grid-cols-2 gap-6">
-          {seo.stats.map((stat) => (
-            <article key={stat.id} className="card p-6 border-amber-400/20">
-              <p className="text-xs uppercase tracking-widest text-amber-300">Verified</p>
-              <p className="font-display text-3xl text-white mt-2">{stat.value}</p>
-              <p className="text-slate-300 mt-1">{stat.label}</p>
-              <p className="text-sm text-slate-500 mt-3">
-                Suggested claim : {stat.claimed}. {stat.todo}
-              </p>
-            </article>
-          ))}
-        </div>
       </div>
     </section>
   );

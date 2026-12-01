@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16112b"/>
+      <stop offset="1" stop-color="#090d1a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <rect x="54" y="48" width="1092" height="579" rx="20" fill="#15182b" stroke="#302d55"/>
+  <circle cx="88" cy="82" r="6" fill="#f472b6"/>
+  <circle cx="108" cy="82" r="6" fill="#67e8f9"/>
+  <circle cx="128" cy="82" r="6" fill="#334155"/>
+  <rect x="54" y="112" width="1092" height="2" fill="#302d55"/>
+  <text x="110" y="210" fill="#67e8f9" font-family="Inter,Arial" font-size="34" font-weight="800">AISAMURAI AI</text>
+  <text x="110" y="290" fill="#f8fafc" font-family="Inter,Arial" font-size="58" font-weight="800">AI automation for</text>
+  <text x="110" y="355" fill="url(#accent)" font-family="Inter,Arial" font-size="58" font-weight="800">smarter businesses.</text>
+  <rect x="110" y="412" width="220" height="58" rx="29" fill="url(#accent)"/>
+  <text x="220" y="449" fill="#07101f" font-family="Inter,Arial" font-size="22" text-anchor="middle" font-weight="800">Discover Solutions</text>
+  <g transform="translate(760 170)">
+    <rect width="300" height="340" rx="24" fill="#0c1021" stroke="#48466b"/>
+    <circle cx="150" cy="145" r="82" fill="none" stroke="#67e8f9" stroke-width="12"/>
+    <circle cx="150" cy="145" r="44" fill="#f472b6" opacity=".75"/>
+    <path d="M150 63 V227 M68 145 H232" stroke="#818cf8" stroke-width="8" opacity=".65"/>
+  </g>
+</svg>
