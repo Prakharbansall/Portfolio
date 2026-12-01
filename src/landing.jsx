@@ -19,23 +19,15 @@ export default function Hero() {
             </a>
           </div>
         </div>
-        <div className="hero-visual" aria-label="Prakhar Bansal developer profile">
-          <div className="profile-frame" aria-hidden="true">
-            <div className="pb-monogram">PB</div>
-            <div className="code-window">
-              <span className="code-dot dot-red" />
-              <span className="code-dot dot-yellow" />
-              <span className="code-dot dot-green" />
-              <p><b>const</b> developer = {`{`}</p>
-              <p>&nbsp;&nbsp;name: <em>"Prakhar"</em>,</p>
-              <p>&nbsp;&nbsp;stack: <em>"MERN"</em>,</p>
-              <p>&nbsp;&nbsp;focus: <em>"SEO"</em></p>
-              <p>{`}`};</p>
-            </div>
+        <div className="hero-visual">
+          <div className="profile-frame">
+            <img src={profile.image} alt={profile.imageAlt} width="1200" height="800" fetchPriority="high" />
           </div>
-          <div className="floating-chip chip-one">Frontend</div>
-          <div className="floating-chip chip-two">MERN</div>
-          <div className="floating-chip chip-three">SEO</div>
+          <ul className="hero-specialties" aria-label="Areas of focus">
+            <li>Frontend</li>
+            <li>MERN</li>
+            <li>SEO</li>
+          </ul>
         </div>
       </div>
     </section>
